@@ -1,0 +1,14 @@
+O que vou usar:
+	1. São duas fazes
+	Primeira fase: Movementação, playe vai aprender os comandos basicos
+	Segunda fase: Sobreviver por 3 minutos
+	2. O personagem vai poder fazer:
+		-Pular
+		-Corre
+		-Dashe
+	3. O mapa, dois cenarios:
+		primeiro Fase movimentação: Andar--> Pular --> dach --> dash atraversando coisas
+		Segunda castelo: passa pela porta --> entra no corredor --> entra em outra porta--> chega no boss
+	
+	4. Ataque:
+		A cada um minuto o jogador poderar da um rit no boss, tem que a certar 3 veses.
